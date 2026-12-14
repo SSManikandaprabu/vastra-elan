@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-void: #0a0a0a;
+  --bg-charcoal: #151413;
+  --text-bone: #eae5dc;
+  --text-stone: #8c867b;
+  --accent-gold: #b89b5e;
+  --accent-indigo: #1b2240;
+}
+
+html {
+  background-color: #0a0a0a;
+  color: #eae5dc;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #eae5dc;
+  overflow-x: hidden;
+  selection-background-color: #b89b5e;
+}
+
+::selection {
+  background-color: #b89b5e;
+  color: #0a0a0a;
+}
+
+/* Editorial label utility */
+.mono-label {
+  font-family: var(--font-jetbrains), monospace;
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+/* Vertical side label */
+.vertical-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* Film grain overlay */
+.film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.55'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 180px 180px;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+}
+
+/* Hairline dividers */
+.zari-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(184, 155, 94, 0) 0%,
+    rgba(184, 155, 94, 0.55) 50%,
+    rgba(184, 155, 94, 0) 100%
+  );
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 155, 94, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

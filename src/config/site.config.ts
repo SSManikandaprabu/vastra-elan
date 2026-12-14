@@ -1,0 +1,146 @@
+import { ASSETS } from "./assets.config";
+
+export const SITE_CONFIG = {
+  brand: {
+    name: "VASTRA ÉLAN",
+    devanagari: "वस्त्र",
+    tagline: "Draped in Defiance",
+    location: "JAIPUR · MUMBAI · PARIS",
+    season: "AUTUMN / WINTER — ARCHIVE 01",
+    email: "atelier@vastraelan.com",
+  },
+  colors: {
+    void: "#0A0A0A",
+    charcoal: "#151413",
+    bone: "#EAE5DC",
+    stone: "#8C867B",
+    gold: "#B89B5E",
+    indigo: "#1B2240",
+  },
+  nav: {
+    links: [
+      { label: "HOME", href: "/", index: "01" },
+      { label: "COLLECTION", href: "/collection", index: "02" },
+      { label: "LOOKBOOK", href: "/lookbook", index: "03" },
+    ],
+  },
+  hero: {
+    marker: "01 — PROLOGUE",
+    devanagariAccent: "वस्त्र · देह · विद्रोह",
+    headlineLines: ["Draped", "In", "Defiance."],
+    subcopy:
+      "Handloom mulberry silk, real silver-gilt zari, and brutalist tailoring. Born in the looms of Varanasi and Jaipur.",
+    cta: "ENTER THE WORLD",
+  },
+  collection: {
+    marker: "02 — COLLECTION",
+    title: "Fragments of Heritage",
+    devanagariAccent: "परंपरा",
+    description:
+      "Sixteen-count handspun khadi meets architectural wool. Every drape is engineered to hold tension—never ornamental, always sovereign.",
+    cta: "STYLE FILM",
+    counter: "02 / 06",
+  },
+  philosophy: {
+    marker: "03 — PHILOSOPHY",
+    giantWord: "DEFY",
+    statements: [
+      "We design for women who wear tradition on their own terms.",
+      "Heritage is our only luxury.",
+    ],
+    devanagariAccent: "विद्रोह",
+  },
+  craft: {
+    marker: "04 — CRAFT",
+    title: "The Living Loom",
+    devanagariAccent: "कारीगरी",
+    facts: [
+      { value: 100, suffix: "%", label: "HANDLOOM", detail: "Zero power-loom intervention" },
+      { value: 120, suffix: " hrs", label: "PER PIECE", detail: "Single-artisan pit-loom weave" },
+      { value: 24, suffix: "k", label: "ZARI BY MASTER WEAVERS", detail: "Pure silver core, gold-dipped" },
+    ],
+  },
+  runway: {
+    marker: "05 — RUNWAY",
+    title: "Cathedral of Stone",
+    subtitle: "DRAG OR SCROLL TO EXPLORE",
+    looks: [
+      {
+        id: "01",
+        name: "Sovereign Camel",
+        silhouette: "Structured Overcoat & Khadi Rib",
+        fabric: "Hand-felted Merino & Raw Silk",
+        price: "₹1,45,000",
+        asset: ASSETS.lookbook1,
+      },
+      {
+        id: "02",
+        name: "Bone Tailored",
+        silhouette: "Double-Breasted Khadi Suit",
+        fabric: "200-Count Unbleached Khadi",
+        price: "₹1,18,000",
+        asset: ASSETS.lookbook2,
+      },
+      {
+        id: "03",
+        name: "Mughal Arch",
+        silhouette: "Charcoal Kadwa Zari Saree",
+        fabric: "Chanderi Silk & Antique Zari",
+        price: "₹2,60,000",
+        asset: ASSETS.lookbook3,
+      },
+      {
+        id: "04",
+        name: "Nocturne Pallu",
+        silhouette: "Midnight Silk Drape",
+        fabric: "Banarasi Mulberry & Gold Thread",
+        price: "₹2,10,000",
+        asset: ASSETS.lookbook4,
+      },
+      {
+        id: "05",
+        name: "Atrium Formation",
+        silhouette: "Slate Architectural Saree-Suit",
+        fabric: "Brushed Wool-Silk Blend",
+        price: "₹1,85,000",
+        asset: ASSETS.lookbook5,
+      },
+      {
+        id: "06",
+        name: "Ivory Armor",
+        silhouette: "Tailored Saree-Jacket",
+        fabric: "Tussar Silk & Structured Linen",
+        price: "₹1,62,000",
+        asset: ASSETS.lookbook6,
+      },
+      {
+        id: "07",
+        name: "Concrete Chiaroscuro",
+        silhouette: "Obsidian Organza Drape",
+        fabric: "Hand-dyed Kora Organza",
+        price: "₹1,95,000",
+        asset: ASSETS.lookbook7,
+      },
+      {
+        id: "08",
+        name: "Zari Relic",
+        silhouette: "Archival Brocade Study",
+        fabric: "Real Zari on Black Mulberry",
+        price: "BESPOKE",
+        asset: ASSETS.lookbook8,
+      },
+    ],
+  },
+  footer: {
+    marker: "06 — ATELIER",
+    newsletterLabel: "PRIVATE DISPATCHES",
+    newsletterPlaceholder: "ENTER YOUR EMAIL",
+    socials: [
+      { label: "INSTAGRAM", href: "https://instagram.com" },
+      { label: "VIMEO", href: "https://vimeo.com" },
+      { label: "ATELIER", href: "/collection" },
+    ],
+    copyright: "© 2026 VASTRA ÉLAN. ALL RIGHTS RESERVED.",
+  },
+  assets: ASSETS,
+};
